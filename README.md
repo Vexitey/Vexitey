@@ -1,16 +1,34 @@
-## Hi there 👋
+# VEXitEY
 
-<!--
-**Vexitey/Vexitey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Managed IT services** — reliable technology support for businesses that want to focus on growth, not downtime.
 
-Here are some ideas to get you started:
+[Website](https://vexitey.com/) · [Services](https://vexitey.com/services/) · [Contact](https://vexitey.com/contact/) · Phone: **(815) 749-0600**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Who we are
+
+VEXitEY is a managed service provider (MSP) helping small, medium, and enterprise teams with day-to-day IT: security awareness, backups, software risk, remote support, VoIP, and practical business technology.
+
+### What you’ll find here
+
+- **IT education** materials that pair with our YouTube channel  
+- **Product demos** and example configs / walkthroughs  
+- Open notes and tools we can share without client-sensitive data  
+
+### Content focus
+
+| Pillar | Examples |
+|--------|----------|
+| IT Education | Backups, phishing, MFA, patching, cloud basics |
+| Product Demo | Tools, portals, setups, and recommended stacks |
+
+### Connect
+
+- **Web:** [vexitey.com](https://vexitey.com/)  
+- **Email:** info@vexitey.com  
+- **HQ:** Joliet, IL · serving businesses nationwide  
+
+---
+
+*Providing you with IT solutions that work for you.*
