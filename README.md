@@ -26,8 +26,8 @@ VEXitEY is a managed service provider (MSP) helping small, medium, and enterpris
 ### Connect
 
 - **Web:** [vexitey.com](https://vexitey.com/)  
-- **Email:** info@vexitey.com  
-- **HQ:** Joliet, IL · serving businesses nationwide  
+- **Email:** vexitey@gmail.com  
+- **HQ:** Mokena, IL · serving businesses nationwide  
 
 ---
 
